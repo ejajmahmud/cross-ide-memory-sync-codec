@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cross-ide-memory-sync-codec"
+version = "0.1.0"
+description = "Parses and translates developer memory and rule entries bidirectionally between AGENTS.md, CLAUDE.md, and .cursorrules formats using LWW-element-set merges and conflict detection"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+cross-ide-memory-sync-codec = "cross_ide_memory_sync_codec.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cross_ide_memory_sync_codec*"]
